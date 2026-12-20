@@ -1,0 +1,8 @@
+node_modules/
+*.zxp
+.DS_Store
+test-results/
+tests/screenshots/*.png
+!docs/*.png
+*.p12
+*.pfx

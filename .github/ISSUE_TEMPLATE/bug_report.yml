@@ -1,0 +1,57 @@
+name: Bug report
+description: Something in Midcurve doesn't work the way it should.
+labels: [bug]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks for taking the time to report this. The more detail you give, the faster it gets fixed.
+  - type: input
+    id: midcurve-version
+    attributes:
+      label: Midcurve version
+      description: The version in the name of the .zxp you installed.
+      placeholder: "0.9.0"
+    validations:
+      required: true
+  - type: input
+    id: ae-version
+    attributes:
+      label: After Effects version
+      placeholder: "After Effects 2025 (25.1)"
+    validations:
+      required: true
+  - type: dropdown
+    id: os
+    attributes:
+      label: Operating system
+      options:
+        - Windows
+        - macOS
+    validations:
+      required: true
+  - type: input
+    id: os-version
+    attributes:
+      label: OS version
+      placeholder: "Windows 11 24H2, macOS 15.2"
+  - type: textarea
+    id: what-happened
+    attributes:
+      label: What happened?
+      description: What you did, what you expected, and what happened instead.
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: Steps to reproduce
+      placeholder: |
+        1. Select two position keyframes
+        2. Drag the Tween slider to 75%
+        3. ...
+  - type: textarea
+    id: media
+    attributes:
+      label: Screenshot or screen recording
+      description: Drag files in here if you have them. A short recording helps a lot with curve bugs.

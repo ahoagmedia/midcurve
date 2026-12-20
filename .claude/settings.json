@@ -1,0 +1,10 @@
+{
+  "extraKnownMarketplaces": {
+    "adobe-skills": {
+      "source": {
+        "source": "github",
+        "repo": "adobe/skills"
+      }
+    }
+  }
+}

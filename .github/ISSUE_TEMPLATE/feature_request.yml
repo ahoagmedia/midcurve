@@ -1,0 +1,23 @@
+name: Feature request
+description: Suggest a tool, shortcut or workflow for Midcurve.
+labels: [enhancement]
+body:
+  - type: textarea
+    id: problem
+    attributes:
+      label: What are you trying to do?
+      description: Describe the animation task, and what makes it slow or awkward today.
+    validations:
+      required: true
+  - type: textarea
+    id: idea
+    attributes:
+      label: What would help?
+      description: The tool, slider, shortcut or behaviour you have in mind.
+    validations:
+      required: true
+  - type: textarea
+    id: reference
+    attributes:
+      label: Reference from other apps
+      description: If Blender, Houdini, Maya or another tool does this well, say how. Links and clips welcome.
