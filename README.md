@@ -2,11 +2,29 @@
 
 [![Tests](https://github.com/ahoagmedia/midcurve/actions/workflows/test.yml/badge.svg)](https://github.com/ahoagmedia/midcurve/actions/workflows/test.yml) [![Buy Me a Coffee](https://img.shields.io/badge/Buy%20me%20a%20coffee-ffdd00?logo=buymeacoffee&logoColor=black)](https://buymeacoffee.com/ahoagmedia)
 
-A dockable graph editor and animation toolbar for Adobe After Effects, built to the standard of Blender's and Houdini's graph editors. It adds multi-channel colour-coded curves, 3D-style navigation, a lattice cage, buffer and ghost curves, and the tweening sliders animators know from Houdini's Animation Toolbar and Blastframe's GraphKit.
+A dockable graph editor and animation toolbar for Adobe After Effects, built to the standard of Blender's and Houdini's graph editors. It adds multi-channel color-coded curves, 3D-style navigation, a lattice cage, buffer and ghost curves, and the tweening sliders animators know from Houdini's Animation Toolbar and Blastframe's GraphKit.
 
-![Midcurve graph editor](docs/screenshot.png)
+![Midcurve in action: the Tween slider, tangents in unison across two properties, and the lattice cage](docs/midcurve-hero.gif)
 
-**TL;DR:** run `scripts/install-dev.sh` (macOS) or `scripts/install-dev.ps1` (Windows), restart After Effects, and open **Window › Extensions › Midcurve Graph Editor**. Select animated layers or properties in the Timeline and their curves appear in the panel.
+## TL;DR: Install
+
+### Option 1: ZXP Installer (easiest)
+
+1. Download the latest signed `.zxp` file from [Releases](https://github.com/ahoagmedia/midcurve/releases).
+2. Install the free [ZXP Installer](https://aescripts.com/learn/zxp-installer/) from aescripts + aeplugins (macOS and Windows).
+3. Quit After Effects.
+4. Open ZXP Installer and drag the `.zxp` file into its window. If it asks for an app, choose After Effects.
+5. Reopen After Effects and go to **Window › Extensions › Midcurve Graph Editor**.
+
+### Option 2: Install script (for development)
+
+Clone or download this repo, run `scripts/install-dev.sh` (macOS) or `scripts/install-dev.ps1` (Windows), then restart After Effects and open **Window › Extensions › Midcurve Graph Editor**.
+
+### Start animating
+
+Select animated layers or properties in the Timeline, and their curves appear in the panel.
+
+Requires After Effects 2022 or later. Trouble installing? Email midcurve@ahoagmedia.com.
 
 ## Why Midcurve
 

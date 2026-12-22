@@ -1,11 +1,8 @@
 # MIDCURVE TASK LIST
 ## General
 - [ ] Public release prep (from the Midcurve public release plan, Dec 16)
-	- [ ] README: hero GIF, case study link, "Tested on" line (AE versions and OS), License section, credits, built with Claude Code note.
-	- [ ] Set the repo description, topics and social preview image (1280x640).
+	- [ ] Set the repo social preview image (1280x640).
 - [ ] Launch media (from the Midcurve public release plan, Dec 16)
-	- [ ] README GIF, 10-15s, cut from the case study hero loop.
-	- [ ] Social preview image from the Demo Night deck cover or panel screenshot.
 	- [ ] Host the browser demo (npm run demo, runs on the AE mock) on GitHub Pages, so people can try Midcurve without After Effects.
 	- [ ] Embed browser demo on ahoag.media case study page.
 	- [ ] 60-90s demo video with voiceover. Script it from the Demo Night deck's speaker notes.
@@ -27,3 +24,4 @@
 	- [ ] Ability to reorder top menu sliders and N-panel tool order.
 	- [ ] Ability to hide/show tools as needed.
 - [ ] Right click menu in graph editor to access N-panel items for easier application/navigation.
+- [ ] Implement in-sequence offsetting of curves start / end times, similar to quick offset functionality in After Effects.
