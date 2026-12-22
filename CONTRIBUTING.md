@@ -26,6 +26,7 @@ Run both `npm test` and `npm run e2e` before opening a pull request.
 - `extension/jsx/host.jsx` is ExtendScript (ES3). It can't use arrow functions, `let`/`const`, template literals, ES5 array helpers or `JSON`. A test enforces this.
 - `extension/dev/ae-mock.js` is a strict fake of the After Effects scripting DOM. When After Effects behaves in a way the mock doesn't, add the behaviour to the mock (see `AEMock.quirks`) and cover it with a test.
 - There's no build step. Panel scripts attach to the global `AT` namespace and load via `<script>` tags in `extension/index.html`.
+- `docs/DECISIONS.md` explains why existing behaviour is the way it is. Read it before changing a tool, shortcut or default.
 - `TASKLIST.md` is the project's task list. If your change finishes an item, tick it in the same commit.
 - Reference for the After Effects scripting API: https://ae-scripting.docsforadobe.dev/
 
