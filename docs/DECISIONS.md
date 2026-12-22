@@ -51,6 +51,7 @@ These came from the owner's notes after using builds in After Effects, and from 
 | 2026-12-20 | The CHANGELOG keeps its line about the rename from Aetween, and the README names the working title on purpose. |
 | 2026-12-20 | The `v0.9.0` tag points at the squashed `v0.9.0 Beta Release` commit. The signed `.zxp` on the Release was built before the squash, from an identical `extension/` folder. |
 | 2026-12-22 | This repository is the single source of truth for Midcurve development. |
+| 2026-12-22 | **midcurve@ahoagmedia.com** is the one contact email, in the README and `CONTRIBUTING.md`. |
 
 ## Open questions
 

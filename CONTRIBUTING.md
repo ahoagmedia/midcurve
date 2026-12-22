@@ -2,11 +2,11 @@
 
 Thanks for your interest in Midcurve. Bug reports, ideas and pull requests are welcome.
 
-For questions, bug reports or licensing concerns, email info@ahoagmedia.com.
+For questions, bug reports or licensing concerns, email midcurve@ahoagmedia.com.
 
 ## Reporting a bug
 
-Open a GitHub issue, or email info@ahoagmedia.com. Please include:
+Open a GitHub issue, or email midcurve@ahoagmedia.com. Please include:
 
 - your After Effects version and operating system,
 - what you did, what you expected, and what happened,

@@ -193,7 +193,7 @@ Midcurve is a passion project, and it's free for everyone. No paid tier, no lock
 
 ## Contributing and contact
 
-See [CONTRIBUTING.md](CONTRIBUTING.md) and [CHANGELOG.md](CHANGELOG.md). Questions, bug reports and licensing concerns: info@ahoagmedia.com.
+See [CONTRIBUTING.md](CONTRIBUTING.md) and [CHANGELOG.md](CHANGELOG.md). Questions, bug reports and licensing concerns: midcurve@ahoagmedia.com.
 
 Official releases are published only on this repository's GitHub Releases page.
 
