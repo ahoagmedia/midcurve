@@ -6,3 +6,5 @@ tests/screenshots/*.png
 !docs/*.png
 *.p12
 *.pfx
+CLAUDE.local.md
+.claude/settings.local.json

@@ -4,6 +4,10 @@ All notable changes to Midcurve are recorded here. The format follows [Keep a Ch
 
 ## [Unreleased]
 
+### Added
+
+- `docs/DECISIONS.md`: the reasoning behind Midcurve's behaviour, its history and open questions. `CLAUDE.md` now names this repository as the single source of truth for development.
+
 ## [0.9.0] - 2026-12-19
 
 ### Added
