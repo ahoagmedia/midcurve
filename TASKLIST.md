@@ -27,3 +27,4 @@
 	- [ ] Ability to hide/show tools as needed.
 - [ ] Right click menu in graph editor to access N-panel items for easier application/navigation.
 - [ ] Implement in-sequence offsetting of curves start / end times, similar to quick offset functionality in After Effects.
+- [ ] Blender style shortcuts in graph editor. G - move, R - rotate, S - scale.
