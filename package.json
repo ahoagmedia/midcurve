@@ -1,6 +1,6 @@
 {
   "name": "midcurve",
-  "version": "0.9.0",
+  "version": "0.9.1",
   "private": true,
   "author": "Claude generated with direction from Andrew Hoag (@ahoagmedia)",
   "description": "Midcurve — a dockable graph editor and animation toolbar for Adobe After Effects (CEP panel).",

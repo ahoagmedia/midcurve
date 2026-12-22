@@ -11,7 +11,7 @@
  * Reference: https://ae-scripting.docsforadobe.dev/ (Property, KeyframeEase, CompItem).
  */
 var Midcurve = (function () {
-  var VERSION = '0.9.0';
+  var VERSION = '0.9.1';
   var MAX_GHOST_SAMPLES = 600;
 
   // ------------------------------------------------------------------ JSON

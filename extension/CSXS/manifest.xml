@@ -2,10 +2,10 @@
 <!--
   Midcurve — CEP manifest. After Effects 2022 (22.0) and later (CSXS 11+).
 -->
-<ExtensionManifest Version="7.0" ExtensionBundleId="com.ahoagmedia.midcurve" ExtensionBundleVersion="0.9.0"
+<ExtensionManifest Version="7.0" ExtensionBundleId="com.ahoagmedia.midcurve" ExtensionBundleVersion="0.9.1"
                    ExtensionBundleName="Midcurve" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
   <ExtensionList>
-    <Extension Id="com.ahoagmedia.midcurve.panel" Version="0.9.0"/>
+    <Extension Id="com.ahoagmedia.midcurve.panel" Version="0.9.1"/>
   </ExtensionList>
   <ExecutionEnvironment>
     <HostList>
