@@ -14,6 +14,8 @@ const TYPES = { '.html': 'text/html', '.js': 'text/javascript', '.jsx': 'text/ja
 function serve() {
   return new Promise((resolve) => {
     const srv = http.createServer((req, res) => {
+      // Full Chrome asks for this on its own. A 404 would count as a page error, and the panel has no favicon.
+      if (req.url === '/favicon.ico') { res.writeHead(204); res.end(); return; }
       const f = path.join(ROOT, decodeURIComponent(req.url.split('?')[0]).replace(/^\/$/, '/index.html'));
       fs.readFile(f, (err, data) => {
         if (err) { res.writeHead(404); res.end(); return; }

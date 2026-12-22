@@ -38,6 +38,7 @@ These came from the owner's notes after using builds in After Effects, and from 
 | Interface size uses `calc(Npx * var(--s))`, not CSS `zoom` | Pointer maths stays correct in CEP's older Chromium. No size goes below 100%, so targets stay 24px. |
 | **Tab** switches the value and speed graphs only while the graph, or nothing, has focus | Keyboard users need Tab to move around the panel. |
 | CI runs only the unit tests (`npm test`, Node 22) | The browser tests need Playwright, which isn't a project dependency. Run `npm run e2e` locally before pushing. |
+| Releases are signed from `dist/midcurve`, which `npm run package` rebuilds each time | The v0.9.0 `.zxp` was staged by hand and shipped a second copy of the extension in an `extension/` subfolder, including `.debug`. |
 | `adobe/skills` is registered but not installed, and the repo has its own `panel-accessibility` skill | Adobe's marketplace had no After Effects, CEP or ExtendScript skill, and its accessibility skill covers only AEM Edge Delivery sites (checked Dec 2026). |
 
 ## Project
