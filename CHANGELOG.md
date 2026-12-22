@@ -7,6 +7,12 @@ All notable changes to Midcurve are recorded here. The format follows [Keep a Ch
 ### Added
 
 - `docs/DECISIONS.md`: the reasoning behind Midcurve's behaviour, its history and open questions. `CLAUDE.md` now names this repository as the single source of truth for development.
+- `npm run package` makes the clean copy of the extension that gets signed for a release.
+
+### Fixed
+
+- The `.zxp` no longer carries a second copy of the extension, or the `.debug` file used in development. The v0.9.0 package had both.
+- `npm run e2e` passes in full Google Chrome, which asks for a favicon the panel doesn't have.
 
 ## [0.9.0] - 2026-12-19
 

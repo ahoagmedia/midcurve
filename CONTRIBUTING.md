@@ -2,11 +2,11 @@
 
 Thanks for your interest in Midcurve. Bug reports, ideas and pull requests are welcome.
 
-For questions, bug reports or licensing concerns, email info@ahoagmedia.com.
+For questions, bug reports or licensing concerns, email midcurve@ahoagmedia.com.
 
 ## Reporting a bug
 
-Open a GitHub issue, or email info@ahoagmedia.com. Please include:
+Open a GitHub issue, or email midcurve@ahoagmedia.com. Please include:
 
 - your After Effects version and operating system,
 - what you did, what you expected, and what happened,
@@ -49,8 +49,8 @@ Midcurve is licensed under the GNU General Public License v3.0 (GPL-3.0-only). B
 
 1. Update the version in `extension/CSXS/manifest.xml` (both `ExtensionBundleVersion` and the `Extension` `Version`), `VERSION` in `extension/jsx/host.jsx`, and `package.json`.
 2. Move the "Unreleased" notes in `CHANGELOG.md` under the new version and date.
-3. Copy `extension/` to a clean folder and delete `.debug` from the copy.
-4. Sign it with `ZXPSignCmd` and a timestamp, and verify the result.
+3. Run `npm run package`. It rebuilds `dist/midcurve` from scratch as a clean copy of `extension/`, without `.debug`. Don't copy the folder by hand.
+4. Sign `dist/midcurve` with `ZXPSignCmd` and a timestamp, and verify the result.
 5. Create a GitHub Release with a `vX.Y.Z` tag and attach the `.zxp`.
 
 Never commit a signing certificate (`*.p12`, `*.pfx`) or its password. `.gitignore` excludes certificate files.

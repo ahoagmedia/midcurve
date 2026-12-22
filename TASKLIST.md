@@ -8,6 +8,9 @@
 	- [ ] Host the browser demo (npm run demo, runs on the AE mock) on GitHub Pages, so people can try Midcurve without After Effects.
 	- [ ] Embed browser demo on ahoag.media case study page.
 	- [ ] 60-90s demo video with voiceover. Script it from the Demo Night deck's speaker notes.
+- [x] Use one contact email everywhere. README's install section says midcurve@ahoagmedia.com, but its contact section and `CONTRIBUTING.md` say info@ahoagmedia.com. Ask the owner which one before changing it.
+- [x] `npm run e2e` fails in full Google Chrome only because the test server returns 404 for `/favicon.ico`.
+- [x] The v0.9.0 `.zxp` contains a second copy of the extension in an `extension/` subfolder, including `.debug`. Fix the packaging for v0.9.1.
 
 ## UX/UI
 - [x] Add middle click variable scrubbing levels per Houdini UX on sliders.

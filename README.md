@@ -53,11 +53,12 @@ Midcurve was first shown, under its working name AEtween, at NY Product Design's
 | macOS | `scripts/install-dev.sh` (add `--copy` to copy rather than symlink) | `~/Library/Application Support/Adobe/CEP/extensions/com.ahoagmedia.midcurve` |
 | Windows | `powershell -ExecutionPolicy Bypass -File scripts\install-dev.ps1` (add `-Link` for a junction) | `%APPDATA%\Adobe\CEP\extensions\com.ahoagmedia.midcurve` |
 
-To distribute a signed build, package the `extension/` folder with Adobe's `ZXPSignCmd`:
+To distribute a signed build, run `npm run package`. It makes a clean copy of `extension/` in `dist/midcurve`, without `.debug`. Sign that copy, not `extension/` itself, with Adobe's `ZXPSignCmd`:
 
 ```
+npm run package
 ZXPSignCmd -selfSignedCert US CA Company "Name" password cert.p12
-ZXPSignCmd -sign extension midcurve.zxp cert.p12 password -tsa http://timestamp.digicert.com
+ZXPSignCmd -sign dist/midcurve midcurve.zxp cert.p12 password -tsa http://timestamp.digicert.com
 ```
 
 ## Using the panel
@@ -193,7 +194,7 @@ Midcurve is a passion project, and it's free for everyone. No paid tier, no lock
 
 ## Contributing and contact
 
-See [CONTRIBUTING.md](CONTRIBUTING.md) and [CHANGELOG.md](CHANGELOG.md). Questions, bug reports and licensing concerns: info@ahoagmedia.com.
+See [CONTRIBUTING.md](CONTRIBUTING.md) and [CHANGELOG.md](CHANGELOG.md). Questions, bug reports and licensing concerns: midcurve@ahoagmedia.com.
 
 Official releases are published only on this repository's GitHub Releases page.
 
