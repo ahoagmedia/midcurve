@@ -11,6 +11,7 @@ Why Midcurve works the way it does, and how it got here. `README.md` says what t
 | It's a dockable panel | It has to sit in the After Effects workspace beside the Timeline, with a modern UI. |
 | Every edit is one After Effects undo step | Undo has to behave the way it does for native edits. Steps are named `Midcurve: …`. |
 | Free, with no paid tier or locked features | It's a passion project. Donations are optional and never unlock anything. |
+| Buy Me a Coffee is the only way to donate | `.github/FUNDING.yml` gives the repo its Sponsor button, and the README's Support section has the link and a QR code. |
 
 ## Interaction
 
@@ -36,6 +37,7 @@ These came from the owner's notes after using builds in After Effects, and from 
 | Text, field and accent colours are derived from the host skin at runtime | They hold WCAG 2.2 AA contrast at any After Effects brightness. |
 | Interface size uses `calc(Npx * var(--s))`, not CSS `zoom` | Pointer maths stays correct in CEP's older Chromium. No size goes below 100%, so targets stay 24px. |
 | **Tab** switches the value and speed graphs only while the graph, or nothing, has focus | Keyboard users need Tab to move around the panel. |
+| CI runs only the unit tests (`npm test`, Node 22) | The browser tests need Playwright, which isn't a project dependency. Run `npm run e2e` locally before pushing. |
 | `adobe/skills` is registered but not installed, and the repo has its own `panel-accessibility` skill | Adobe's marketplace had no After Effects, CEP or ExtendScript skill, and its accessibility skill covers only AEM Edge Delivery sites (checked Dec 2026). |
 
 ## Project
@@ -46,6 +48,8 @@ These came from the owner's notes after using builds in After Effects, and from 
 | 2026-12-17 | Licensed **GPL-3.0-only**. It's open source, and anyone who distributes a copy, paid or free, has to pass on the full source. |
 | 2026-12-17 | First release is **v0.9.0, a public beta**, so people expect rough edges. |
 | 2026-12-17 | Credit line: "Claude generated with direction from Andrew Hoag (@ahoagmedia)". |
+| 2026-12-20 | The CHANGELOG keeps its line about the rename from Aetween, and the README names the working title on purpose. |
+| 2026-12-20 | The `v0.9.0` tag points at the squashed `v0.9.0 Beta Release` commit. The signed `.zxp` on the Release was built before the squash, from an identical `extension/` folder. |
 | 2026-12-22 | This repository is the single source of truth for Midcurve development. |
 
 ## Open questions

@@ -2,6 +2,8 @@
 ## General
 - [ ] Public release prep (from the Midcurve public release plan, Dec 16)
 	- [ ] Set the repo social preview image (1280x640).
+	- [ ] README: add the case study link and a "Tested on" line (After Effects 26.5.4, Windows 11 Pro).
+	- [ ] Remove `docs/screenshot.png` or use it again: nothing links to it since the hero GIF replaced it.
 - [ ] Launch media (from the Midcurve public release plan, Dec 16)
 	- [ ] Host the browser demo (npm run demo, runs on the AE mock) on GitHub Pages, so people can try Midcurve without After Effects.
 	- [ ] Embed browser demo on ahoag.media case study page.

@@ -39,3 +39,9 @@ This repository is where Midcurve development lives. A decision, rule or task ma
 - The mock isn't After Effects. When a change touches the host, keyboard, focus, pointer handling or theming, say it hasn't been tested in After Effects and list what the owner should check there.
 - The version number lives in four places: `ExtensionBundleVersion` and the `Extension` `Version` in `extension/CSXS/manifest.xml`, `VERSION` in `extension/jsx/host.jsx`, and `package.json`. Change them together, following "Releasing" in `CONTRIBUTING.md`.
 - Never commit a signing certificate (`*.p12`, `*.pfx`) or its password.
+
+## Commits, pull requests and releases
+
+- Commit messages, PR titles and PR descriptions carry no links to Claude sessions or projects and no earlier project names.
+- Repository settings are the owner's to change: description, topics, Sponsorships, social preview and visibility.
+- Every Release's notes end with this line: "Midcurve is free and always will be. If it helps your work, you can support it at buymeacoffee.com/ahoagmedia."
